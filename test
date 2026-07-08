@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>STRONKI | Profesjonalne strony internetowe</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#08090d;
+color:white;
+}
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:30px;
+background:
+radial-gradient(circle at top,#0066ff55,transparent 40%),
+linear-gradient(135deg,#050505,#111827);
+}
+
+.logo{
+font-size:70px;
+font-weight:900;
+letter-spacing:5px;
+background:linear-gradient(90deg,#00c6ff,#7c3cff);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero h2{
+font-size:42px;
+margin:25px 0;
+}
+
+.hero p{
+font-size:22px;
+color:#ccc;
+}
+
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:16px 45px;
+border-radius:50px;
+background:#0066ff;
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+section{
+max-width:1200px;
+margin:80px auto;
+padding:20px;
+}
+
+.title{
+text-align:center;
+font-size:42px;
+margin-bottom:45px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.card{
+background:#11141c;
+padding:35px;
+border-radius:25px;
+border:1px solid #ffffff10;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#0066ff;
+}
+
+.card h3{
+color:#3b9cff;
+font-size:25px;
+margin-bottom:15px;
+}
+
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.box{
+background:#11141c;
+padding:35px;
+border-radius:25px;
+}
+
+
+.price{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.plan{
+background:#11141c;
+padding:35px;
+border-radius:25px;
+text-align:center;
+}
+
+.plan h3{
+font-size:28px;
+}
+
+.price-number{
+font-size:40px;
+color:#00aaff;
+margin:20px;
+}
+
+
+form{
+background:#11141c;
+padding:35px;
+border-radius:25px;
+max-width:650px;
+margin:auto;
+}
+
+input,textarea{
+width:100%;
+padding:16px;
+margin:10px 0;
+border-radius:12px;
+border:none;
+background:#202531;
+color:white;
+}
+
+button{
+width:100%;
+padding:16px;
+border:0;
+border-radius:30px;
+background:#0066ff;
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+
+
+footer{
+padding:30px;
+text-align:center;
+background:#050505;
+color:#777;
+}
+
+
+@media(max-width:700px){
+.logo{
+font-size:45px;
+}
+
+.hero h2{
+font-size:30px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="hero">
+
+<div>
+
+<div class="logo">
+STRONKI
+</div>
+
+<h2>
+Tworzymy strony internetowe, które pomagają firmom rosnąć
+</h2>
+
+<p>
+Nowoczesny wygląd • Szybkie działanie • Profesjonalny wizerunek
+</p>
+
+<a href="#kontakt" class="btn">
+Poproś o darmową wycenę
+</a>
+
+</div>
+
+</div>
+
+
+
+<section>
+
+<h2 class="title">
+Nasze usługi
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌐 Strony firmowe</h3>
+<p>
+Profesjonalne strony dla małych i dużych firm.
+</p>
+</div>
+
+
+<div class="card">
+<h3>📱 Mobile Design</h3>
+<p>
+Idealny wygląd na telefonach i komputerach.
+</p>
+</div>
+
+
+<div class="card">
+<h3>🚀 Optymalizacja</h3>
+<p>
+Szybkie strony gotowe na zdobywanie klientów.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section>
+
+<h2 class="title">
+Dlaczego STRONKI?
+</h2>
+
+<div class="about">
+
+<div class="box">
+<h3>✨ Indywidualny projekt</h3>
+<p>
+Każda strona jest tworzona pod konkretną firmę i jej potrzeby.
+</p>
+</div>
+
+<div class="box">
+<h3>🤝 Prosty kontakt</h3>
+<p>
+Współpraca od pomysłu aż do gotowej strony.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section>
+
+<h2 class="title">
+Przykładowa oferta
+</h2>
+
+
+<div class="price">
+
+<div class="plan">
+<h3>Start</h3>
+<div class="price-number">499 zł</div>
+<p>Prosta strona firmowa</p>
+</div>
+
+
+<div class="plan">
+<h3>Premium</h3>
+<div class="price-number">999 zł</div>
+<p>Rozbudowana strona z dodatkami</p>
+</div>
+
+
+<div class="plan">
+<h3>Indywidualna</h3>
+<div class="price-number">Wycena</div>
+<p>Projekt dopasowany do firmy</p>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<section id="kontakt">
+
+<h2 class="title">
+Napisz do nas
+</h2>
+
+
+<form action="https://formsubmit.co/karol.szaniawski1@onet.pl" method="POST">
+
+<input name="name" placeholder="Imię i nazwisko">
+
+<input name="email" placeholder="E-mail">
+
+<input name="company" placeholder="Firma">
+
+<textarea name="message" rows="5" placeholder="Opisz czego potrzebujesz"></textarea>
+
+<input type="hidden" name="_subject" value="Zapytanie ze strony STRONKI">
+
+<button>
+Wyślij wiadomość
+</button>
+
+</form>
+
+</section>
+
+
+<footer>
+© 2026 STRONKI | Tworzenie stron internetowych
+</footer>
+
+
+</body>
+</html>
